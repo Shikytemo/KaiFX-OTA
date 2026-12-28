@@ -1,0 +1,8 @@
+{
+  "version": "V1",
+  "patch": "V1",
+  "message": "KaiFX V1 — tampilan silver-black premium: 134 hero, 1.352 skin, 671 emote, recall effect, tower skin, 105 item, custom emote creator, cloud sync, dan semua fitur tersedia lengkap.",
+  "heroesUrl": "https://raw.githubusercontent.com/Shikytemo/KaiFX-OTA/main/heroes.json",
+  "apkUrl": "https://github.com/Shikytemo/KaiFX-OTA/releases/download/v1/KaiFX-V1-universal.apk",
+  "notes": "KaiFX V1 — arm64-v8a, armeabi-v7a, x86, x86_64 (universal) · Semua fitur lengkap · Tanpa langganan, tanpa iklan, tanpa Play Services, tanpa WebView."
+}
