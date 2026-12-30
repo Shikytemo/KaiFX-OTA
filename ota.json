@@ -1,7 +1,7 @@
 {
   "version": "V1",
   "patch": "V1",
-  "message": "KaiFX V1 \u2014 build terbaru: Auto-Hide for MLBB, Turbo Inject Mode, Radiant Kit Battle HUD, 134 hero, 1.352 skin, 671 emote, recall effect, tower skin, 105 item, custom emote creator, cloud sync, dan semua fitur Pro aktif default.",
+  "message": "KaiFX V1 \u2014 build terbaru: Battle FX Studio (Spawn/Elimination/Killing Banner), Auto-Hide for MLBB, Turbo Inject Mode, Radiant Kit Battle HUD, 134 hero, 1.352 skin, 671 emote, recall effect, tower skin, 105 item, custom emote creator, cloud sync, dan semua fitur Pro aktif default.",
   "heroesUrl": "https://raw.githubusercontent.com/Shikytemo/KaiFX-OTA/main/heroes.json",
   "apkUrl": "https://github.com/Shikytemo/KaiFX-OTA/releases/download/v1/KaiFX-V1-universal.apk",
   "notes": "KaiFX V1 \u2014 arm64-v8a, armeabi-v7a, x86, x86_64 (universal) \u00b7 Semua fitur lengkap \u00b7 Tanpa langganan, tanpa iklan, tanpa Play Services, tanpa WebView."
