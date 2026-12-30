@@ -12,6 +12,9 @@ Cloud Vault & update endpoint untuk KaiFX (`com.kaifx`).
 
 - 134 hero lengkap (role, lane, tier, win/pick/ban rate, statistik, skill, combo & guide, matchup, partner).
 - Skin Suite: 1.352 skin, Active Injected Skins, model scale, WALK FX, VFX quality.
+- Auto-Hide for MLBB: sembunyikan KaiFX dari Recents dan keluar background saat membuka MLBB.
+- Turbo Inject Mode: engine paralel 8-core dan RAM cache cepat untuk injeksi lebih responsif.
+- Radiant Kit / Legend Battle HUD: HUD pertempuran kustom dan efek joystick.
 - Cosmetics: 671 battle emote & emoji, 136 recall effect, 31 tower skin & statue, Custom Emote Creator.
 - Equipment & Emblem: 105 equipment, 7 emblem set, 26 talent, counter item build 6 slot.
 - Draft Assistant: 133 combo & skill guide, Manual Matchup, Auto Detect (SMART DRAFT SCAN), rekomendasi build/emblem/talent.
