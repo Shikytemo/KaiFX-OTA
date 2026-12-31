@@ -1,8 +1,8 @@
 {
-  "version": "V1.2",
-  "patch": "V1.2",
-  "message": "KaiFX V1.2 — Studio Axis UI: splash loading screen baru, Heroes Armory Grid, Assistant Menu + 10 kartu dengan subtitle dinamis (Spawn/Elimination/Kill Banner), Settings redesign, sheet VortexFX-style Battle FX Studio dan Prestige Studio (Rank & Stars + Collector & Name FX).",
+  "version": "V1.3",
+  "patch": "V1.3",
+  "message": "KaiFX V1.3 — Fix Prestige deploy stuck 64% (infinite loop applyDoc) + fix RankNewLevel_native bundle patch class implements non-interface",
   "heroesUrl": "https://raw.githubusercontent.com/Shikytemo/KaiFX-OTA/main/heroes.json",
   "apkUrl": "https://github.com/Shikytemo/KaiFX-OTA/releases/download/v1/KaiFX-V1-universal.apk",
-  "notes": "KaiFX V1.2 — arm64-v8a, armeabi-v7a, x86, x86_64 (universal) · Studio Axis UI · Battle FX Studio & Prestige Studio · Semua fitur lengkap · Tanpa langganan, tanpa iklan, tanpa Play Services, tanpa WebView."
+  "notes": "KaiFX V1.3 — arm64-v8a, armeabi-v7a, x86, x86_64 (universal) · Studio Axis UI · Battle FX Studio & Prestige Studio · Semua fitur lengkap · Tanpa langganan, tanpa iklan, tanpa Play Services, tanpa WebView."
 }
