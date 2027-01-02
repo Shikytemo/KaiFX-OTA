@@ -1,7 +1,7 @@
 {
   "version": "V1.3",
   "patch": "V1.3",
-  "message": "KaiFX V1.3 — Fix Prestige deploy stuck 64% (infinite loop applyDoc) + fix RankNewLevel_native bundle patch class implements non-interface",
+  "message": "KaiFX V1.3 — Fix Prestige deploy stuck 64% (infinite loop applyDoc) + fix RankNewLevel_native bundle patch class implements non-interface + Restore Stock sekarang benar-benar deploy (Reset menghapus prefs lalu restore RankNewLevel_native dan UI bundles dari stock backup)",
   "heroesUrl": "https://raw.githubusercontent.com/Shikytemo/KaiFX-OTA/main/heroes.json",
   "apkUrl": "https://github.com/Shikytemo/KaiFX-OTA/releases/download/v1/KaiFX-V1-universal.apk",
   "notes": "KaiFX V1.3 — arm64-v8a, armeabi-v7a, x86, x86_64 (universal) · Studio Axis UI · Battle FX Studio & Prestige Studio · Semua fitur lengkap · Tanpa langganan, tanpa iklan, tanpa Play Services, tanpa WebView."
