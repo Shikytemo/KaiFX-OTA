@@ -1,8 +1,8 @@
 {
-  "version": "V1.3",
-  "patch": "V1.3",
-  "message": "KaiFX V1.3 — Fix Prestige deploy stuck 64% (infinite loop applyDoc) + fix RankNewLevel_native bundle patch class implements non-interface + Restore Stock sekarang benar-benar deploy (Reset menghapus prefs lalu restore RankNewLevel_native dan UI bundles dari stock backup)",
+  "version": "V1.4",
+  "patch": "V1.4",
+  "message": "KaiFX V1.4 — Port VortexFX v4.8: Dual-Form GRA clean · Wwise BKHD validate + self-heal + Official MLBB CDN Stock Restore · filter stub-skin (Cloud Sync 403/404, Cond51 empty-stub) · OEM FUSE (dir:2750) pre-seal guard · Turbo RAM cache + Turbo deploy lane + purge list · Prestige Studio 2-stage (Your Current → New Display) Rank & Collection · fix bintang ** · mini_patch resync + SAF + manifest seal",
   "heroesUrl": "https://raw.githubusercontent.com/Shikytemo/KaiFX-OTA/main/heroes.json",
-  "apkUrl": "https://github.com/Shikytemo/KaiFX-OTA/releases/download/v1/KaiFX-V1-universal.apk",
-  "notes": "KaiFX V1.3 — arm64-v8a, armeabi-v7a, x86, x86_64 (universal) · Studio Axis UI · Battle FX Studio & Prestige Studio · Semua fitur lengkap · Tanpa langganan, tanpa iklan, tanpa Play Services, tanpa WebView."
+  "apkUrl": "https://github.com/Shikytemo/KaiFX-OTA/releases/download/v1.4/KaiFX-V1-universal-v14.apk",
+  "notes": "KaiFX V1.4 — arm64-v8a, armeabi-v7a, x86, x86_64 (universal) · Studio Axis UI · Battle FX Studio & Prestige Studio · port fitur VortexFX v4.8 · Tanpa langganan, tanpa iklan, tanpa Play Services, tanpa WebView."
 }
